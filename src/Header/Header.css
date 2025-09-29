@@ -1,0 +1,16 @@
+.mynav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 0px;
+   background-color: rgb(175, 172, 174); 
+    margin: 10px;
+}
+.mynav ul{
+    display: flex;
+    padding: 0px;
+}
+.mynav ul li{
+list-style: none;
+width:150px;
+}
